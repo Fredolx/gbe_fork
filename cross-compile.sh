@@ -90,7 +90,8 @@ while [[ "$JOBS" = *0* ]]; do JOBS=$(( JOBS - 1 )); done
 cd "$(dirname "$(readlink -f "$0")")"
 
 command -v podman >/dev/null || die "podman is not installed"
-[[ -f "$PREMAKE" && -f third-party/deps/common/zlib/zlib.tar.gz ]] \
+[[ -f "$PREMAKE" && -f third-party/deps/common/zlib/zlib.tar.gz \
+  && -f third-party/deps/ingame_overlay/deps/mini_detour/CMakeLists.txt ]] \
   || die "submodules are missing, run: git submodule update --init --recursive --force"
 chmod +x "$PREMAKE"
 
