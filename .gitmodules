@@ -38,5 +38,5 @@
 	branch = third-party/deps/linux-arm
 [submodule "third-party/deps/ingame_overlay"]
 	path = third-party/deps/ingame_overlay
-	url = https://github.com/Fredolx/ingame_overlay.git
-	branch = fork
+	url = https://github.com/Nemirtingas/ingame_overlay.git
+	branch = develop
