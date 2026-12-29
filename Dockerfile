@@ -15,5 +15,4 @@ RUN git clone --depth 1 https://aur.archlinux.org/msvc-wine-git.git /tmp/msvc-wi
     && makepkg -si --noconfirm \
     && rm -rf /tmp/msvc-wine-git
 
-USER root
 WORKDIR /src
